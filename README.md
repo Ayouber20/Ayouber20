@@ -77,20 +77,20 @@ A full-stack web application designed to manage the activities and services of a
 
 ### 📇 Java Contact Manager
 
-A desktop application developed with Java Swing for managing contacts and storing them in a relational database.
+A desktop application developed with Java Swing for managing contacts and storing data in a Microsoft Access database.
 
 **Main features:**
 
-- Add contacts
-- Update contact information
-- Delete contacts
-- Search for contacts
-- Display saved contacts
-- Database persistence
+- Add, update, delete, and search for contacts
+- Organize contacts by category
+- Manage phone numbers and email addresses
+- Store data using Microsoft Access
 
 **Technologies:**
 
-`Java` `Java Swing` `JDBC` `Microsoft Access`
+`Java` `Java Swing` `JDBC` `UCanAccess` `Microsoft Access`
+
+[View the project](https://github.com/Ayouber20/java-contact-manager)
 
 ---
 
