@@ -4,7 +4,7 @@
 
 I am currently completing a Master's degree in Software Engineering and Intelligent Systems at ENSA Fez.
 
-I am interested in designing and developing full-stack web applications, with a main focus on Java, Spring Boot, Angular, and PostgreSQL.
+I am interested in designing and developing full-stack web applications, with a main focus on Java, Spring Boot, Angular, TypeScript, and PostgreSQL.
 
 My previous professional experience in technical support has also helped me develop strong problem-solving, communication, teamwork, and user-support skills.
 
@@ -14,10 +14,11 @@ My previous professional experience in technical support has also helped me deve
 
 - 🎓 Master's student in Software Engineering and Intelligent Systems
 - 💻 Interested in full-stack web development
-- ☕ Mainly working with Java and Spring Boot
-- 🌐 Building front-end applications with Angular and TypeScript
+- ☕ Building back-end applications with Java and Spring Boot
+- 🌐 Developing front-end interfaces with Angular and TypeScript
 - 🗄️ Working with PostgreSQL and relational databases
-- 📐 Familiar with UML, software architecture, and design patterns
+- 📐 Familiar with UML, REST APIs, MVC architecture, and design patterns
+- 🤖 Exploring Machine Learning and data analysis through academic projects
 - 📍 Based in Fez, Morocco
 
 ---
@@ -26,67 +27,72 @@ My previous professional experience in technical support has also helped me deve
 
 ### Back-End
 
-Java • Java EE • Spring Boot • JPA / Hibernate • Servlets • REST APIs • Maven
+`Java` `Java EE` `Spring Boot` `JPA` `Hibernate` `REST APIs` `Maven`
 
 ### Front-End
 
-Angular • TypeScript • JavaScript • HTML5 • CSS3
+`Angular` `TypeScript` `JavaScript` `HTML5` `CSS3`
 
 ### Databases
 
-PostgreSQL • SQL • Oracle • PL/SQL • JDBC
+`PostgreSQL` `SQL` `Oracle` `PL/SQL` `JDBC`
 
 ### Software Design
 
-UML • Object-Oriented Programming • MVC Architecture • Design Patterns • Software Testing
+`UML` `Object-Oriented Programming` `MVC` `Design Patterns` `Software Testing`
 
 ### Tools
 
-Git • GitHub • Postman • IntelliJ IDEA • Eclipse • Visual Studio Code • pgAdmin
+`Git` `GitHub` `Postman` `IntelliJ IDEA` `Eclipse` `VS Code` `pgAdmin`
 
 ### Additional Knowledge
 
-Machine Learning • Artificial Intelligence • Business Intelligence • DevOps • ERP / Odoo
+`Python` `Machine Learning` `Artificial Intelligence` `Business Intelligence` `DevOps` `ERP / Odoo`
 
 ---
 
-## Featured Projects
+# Featured Projects
 
-### 🏋️ Sports Center Management Application
+## 🏋️ Sports Center Management Application
 
-A full-stack web application designed to manage the activities and services of a sports center.
+A full-stack web application designed to centralize the management of a sports center.
 
-**Main technologies:**
+The application provides dedicated spaces for clients, coaches, and administrators.
 
-`Java` `Spring Boot` `Angular` `TypeScript` `PostgreSQL` `REST API` `JPA`
+### Main Features
 
-**Main features:**
-
-- Client, coach, and administrator spaces
-- User authentication and role management
+- User authentication and role-based access
+- Client, coach, and administrator dashboards
 - Tennis court reservations
-- Reservation conflict validation
+- Reservation conflict and date validation
 - Coaching request management
 - Events and announcements management
-- Responsive user interfaces
+- Responsive interfaces
 - Light and dark themes
 
-[View the project](https://github.com/Ayoubber20/Gym-management-PFE)
+### Technologies
+
+`Java` `Spring Boot` `Angular` `TypeScript` `PostgreSQL` `JPA` `REST API`
+
+[View the project](https://github.com/Ayouber20/Gym-management-PFE)
 
 ---
 
-### 📇 Java Contact Manager
+## 📇 Java Contact Manager
 
-A desktop application developed with Java Swing for managing contacts and storing data in a Microsoft Access database.
+A Java Swing desktop application for managing contacts and storing data in a Microsoft Access database.
 
-**Main features:**
+### Main Features
 
-- Add, update, delete, and search for contacts
+- Add new contacts
+- Search for contacts
+- Update contact information
+- Delete contacts
+- Display saved contacts
 - Organize contacts by category
-- Manage phone numbers and email addresses
-- Store data using Microsoft Access
+- Store data using JDBC and UCanAccess
 
-**Technologies:**
+### Technologies
 
 `Java` `Java Swing` `JDBC` `UCanAccess` `Microsoft Access`
 
@@ -94,46 +100,60 @@ A desktop application developed with Java Swing for managing contacts and storin
 
 ---
 
-### 🚢 Titanic Survival Prediction
+## 🚢 Titanic Survival Prediction
 
-A beginner Machine Learning project based on the Titanic dataset.
+A beginner-friendly Machine Learning project that predicts whether a Titanic passenger survived.
 
-The project explores passenger data and uses a classification model to predict passenger survival.
+The project covers data exploration, preprocessing, model training, evaluation, feature importance, and hyperparameter optimization.
 
-**Topics covered:**
+### Technologies
 
-- Data preparation
-- Data analysis
-- Feature selection
-- Classification
-- Model evaluation
+`Python` `Pandas` `Scikit-learn` `Matplotlib` `Seaborn` `Random Forest` `Jupyter Notebook`
+
+[View the project](https://github.com/Ayouber20/titanic-survival-prediction)
 
 ---
 
-### 🚗 Parking Management System
+## 🚗 Python Parking Management System
 
-A Python program developed to manage vehicles and parking spaces.
+A command-line Python application that simulates the management of a parking lot with 50 spaces.
 
-**Main features:**
+### Main Features
 
-- Vehicle registration
-- Vehicle entry and exit management
-- Available parking space tracking
-- Vehicle search
+- Display parking-space availability
+- Occupy an available space
+- Free an occupied space
+- Find the first available space
+- Display the number of available spaces
+- Validate user input
+
+### Technologies
+
+`Python` `Jupyter Notebook`
+
+[View the project](https://github.com/Ayouber20/python-parking-management)
 
 ---
 
-### 📖 Python Contact Directory
+## 📖 Python Contact Directory
 
-A simple Python application for managing a contact directory.
+A command-line Python application for managing a simple telephone directory.
 
-**Main features:**
+### Main Features
 
 - Add contacts
 - Search for contacts
-- Update contacts
+- Update phone numbers
 - Delete contacts
-- Display all contacts
+- Display contacts alphabetically
+- Prevent duplicate contacts
+- Validate user input
+
+### Technologies
+
+`Python` `Jupyter Notebook`
+
+[View the project](https://github.com/Ayouber20/python-contact-directory)
 
 ---
 
@@ -143,19 +163,7 @@ A simple Python application for managing a contact directory.
 
 **ENSA Fez | 2024 – 2026**
 
-Main subjects:
-
-- Java and Java EE
-- Spring, JPA, and Microservices
-- Angular and React
-- UML and Software Processes
-- Design Patterns and Software Testing
-- Oracle Administration and PL/SQL
-- Artificial Intelligence and Machine Learning
-- Business Intelligence
-- DevOps
-- Project Management
-- ERP and Odoo
+Main subjects include Java EE, Spring, JPA, Angular, React, UML, Design Patterns, Software Testing, Databases, Machine Learning, Artificial Intelligence, Business Intelligence, DevOps, Project Management, and ERP systems.
 
 ### Higher Technician Certificate in Electronic Systems
 
@@ -165,7 +173,7 @@ Main subjects:
 
 ## Professional Experience
 
-### ISP Support Consultant — ALTEN Fez
+### Support Consultant — ALTEN Fez
 
 **March 2023 – March 2025**
 
@@ -180,15 +188,15 @@ Main subjects:
 
 ## Currently Working On
 
-- Improving my full-stack development skills
-- Documenting and publishing my academic projects
-- Building a professional GitHub portfolio
+- Improving myt development skills
+- Building full-stack applications
+- Improving and documenting my academic projects
 - Learning software development best practices
+- Expanding my GitHub portfolio
 
 ---
 
 ## Contact
 
 - 📍 Fez, Morocco
-- 📧 Email: ayoubernannou@gmail.com
-- 💼 LinkedIn: Add your LinkedIn profile here
+- 📧 ayoub.bernannou@hotmail.com
